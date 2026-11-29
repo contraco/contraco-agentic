@@ -59,8 +59,8 @@
     <meta property="og:url" content="https://agentic.contraco.net/how-agents-pay.html">
     <meta property="og:title" content="How Autonomous Agents Execute Payments | contraco">
     <meta property="og:description" content="The legal position on agentic transactions differs by jurisdiction. The financial infrastructure is unsettled everywhere. Frank Meltke of contraco examines the payment architecture gap and the KYA shift.">
-    <meta property="og:logo" content="https://contraco.net/Logo_rectangle.svg">
-    <meta property="og:image" content="https://contraco.net/contraco_4K.png">
+    <meta property="og:logo" content="https://agentic.contraco.net/Logo_rectangle.svg">
+    <meta property="og:image" content="https://agentic.contraco.net/contraco_4K.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="contraco - How Autonomous Agents Execute Payments">
@@ -69,14 +69,14 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="How Autonomous Agents Execute Payments | contraco">
     <meta name="twitter:description" content="The legal position on agentic transactions differs by jurisdiction. The financial infrastructure is unsettled everywhere. A forensic analysis by Frank Meltke.">
-    <meta name="twitter:image" content="https://contraco.net/contraco_4K.png">
+    <meta name="twitter:image" content="https://agentic.contraco.net/contraco_4K.png">
 
     <!-- Schema.org Article -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "Article",
-        "headline": "How Autonomous Agents Execute Payments: The Architecture Behind Machine-Speed Commerce",
+        "headline": "How Autonomous Agents Execute Payments",
         "description": "The legal position on agentic transactions differs by jurisdiction. The financial infrastructure is unsettled everywhere. A forensic analysis of programmable wallets, algorithmic consent, the KYA shift, and the Agentic Commerce Protocol.",
         "url": "https://agentic.contraco.net/how-agents-pay.html",
         "datePublished": "2026-06-04",
@@ -90,6 +90,7 @@
         "publisher": { "@type": "Organization", "name": "contraco", "url": "https://contraco.net/" },
         "isPartOf": {
             "@type": "WebSite",
+            "@id": "https://agentic.contraco.net/#website",
             "name": "Agentic Exposure Audit",
             "url": "https://agentic.contraco.net/"
         }
@@ -266,7 +267,7 @@
         /* ===== HERO ===== */
         .hero {
             padding: 160px 0 100px;
-            background: linear-gradient(160deg, var(--deep-charcoal) 0%, #2a2a2a 60%, #1a1a1a 100%);
+            background: var(--deep-charcoal);
             position: relative;
             overflow: hidden;
         }
@@ -303,7 +304,7 @@
             gap: 10px;
             background: rgba(192, 0, 0, 0.15);
             border: 1px solid rgba(192, 0, 0, 0.3);
-            color: #ff6b6b;
+            color: var(--warm-gray-light);
             font-size: 0.78rem;
             font-weight: 600;
             letter-spacing: 0.12em;
@@ -332,7 +333,7 @@
             font-size: clamp(2.8rem, 5.5vw, 4.8rem);
             font-weight: 600;
             line-height: 1.1;
-            color: #F8F6F3;
+            color: var(--warm-white);
             margin-bottom: 12px;
         }
 
@@ -415,7 +416,7 @@
 
         .btn-ghost:hover {
             border-color: rgba(248,246,243,0.6);
-            color: #F8F6F3;
+            color: var(--warm-white);
             background: rgba(248,246,243,0.06);
         }
 
@@ -733,7 +734,7 @@
 
         /* ===== FOOTER ===== */
         .footer {
-            background: #1a1a1a;
+            background: var(--deep-charcoal);
             color: rgba(248,246,243,0.6);
             padding: 60px 0 30px;
         }
@@ -819,6 +820,7 @@
             .step-block { grid-template-columns: 44px 1fr; }
         }
 
+        @media (max-width: 480px) { .article-layout > *, .signal-grid > * { min-width: 0; } .article-prose, .signal-card { overflow-wrap: anywhere; } }
     </style>
     <script type="application/ld+json">
 {

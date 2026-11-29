@@ -59,8 +59,8 @@
     <meta property="og:url" content="https://agentic.contraco.net/value-capture.html">
     <meta property="og:title" content="Who Captures Value When the Payment Pipe Is Free | contraco">
     <meta property="og:description" content="Open protocols commoditize the payment execution layer. The traditional 2-3% transaction margin collapses. Frank Meltke of contraco examines where commercial value concentrates in a four-layer agentic commerce stack.">
-    <meta property="og:logo" content="https://contraco.net/Logo_rectangle.svg">
-    <meta property="og:image" content="https://contraco.net/contraco_4K.png">
+    <meta property="og:logo" content="https://agentic.contraco.net/Logo_rectangle.svg">
+    <meta property="og:image" content="https://agentic.contraco.net/contraco_4K.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="contraco - Value Capture in Agentic Commerce">
@@ -69,14 +69,14 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Who Captures Value When the Payment Pipe Is Free | contraco">
     <meta name="twitter:description" content="The 2-3% payment processing margin is being commoditized by open protocols. Who captures the value instead? A forensic analysis by Frank Meltke of contraco.">
-    <meta name="twitter:image" content="https://contraco.net/contraco_4K.png">
+    <meta name="twitter:image" content="https://agentic.contraco.net/contraco_4K.png">
 
     <!-- Schema.org Article -->
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "Article",
-        "headline": "Who Captures Value When the Payment Pipe Is Free: The Economics of Agentic Commerce",
+        "headline": "Who Captures Value When the Pipe Is Free",
         "description": "When open protocols commoditize the payment execution layer, the traditional 2-3% transaction margin collapses. A forensic analysis of where commercial value concentrates across the four layers of an agentic commerce stack.",
         "url": "https://agentic.contraco.net/value-capture.html",
         "datePublished": "2026-06-04",
@@ -90,6 +90,7 @@
         "publisher": { "@type": "Organization", "name": "contraco", "url": "https://contraco.net/" },
         "isPartOf": {
             "@type": "WebSite",
+            "@id": "https://agentic.contraco.net/#website",
             "name": "Agentic Exposure Audit",
             "url": "https://agentic.contraco.net/"
         }
@@ -182,7 +183,7 @@
         /* ===== HERO ===== */
         .hero {
             padding: 160px 0 100px;
-            background: linear-gradient(160deg, var(--deep-charcoal) 0%, #2a2a2a 60%, #1a1a1a 100%);
+            background: var(--deep-charcoal);
             position: relative; overflow: hidden;
         }
 
@@ -205,7 +206,7 @@
         .hero-eyebrow {
             display: inline-flex; align-items: center; gap: 10px;
             background: rgba(192, 0, 0, 0.15); border: 1px solid rgba(192, 0, 0, 0.3);
-            color: #ff6b6b; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.12em;
+            color: var(--warm-gray-light); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.12em;
             text-transform: uppercase; padding: 8px 16px; border-radius: 3px; margin-bottom: 36px;
         }
 
@@ -219,7 +220,7 @@
             50% { opacity: 0.5; transform: scale(1.4); }
         }
 
-        .hero-title { font-family: var(--font-serif); font-size: clamp(2.8rem, 5.5vw, 4.8rem); font-weight: 600; line-height: 1.1; color: #F8F6F3; margin-bottom: 12px; }
+        .hero-title { font-family: var(--font-serif); font-size: clamp(2.8rem, 5.5vw, 4.8rem); font-weight: 600; line-height: 1.1; color: var(--warm-white); margin-bottom: 12px; }
         .hero-title-sub { font-family: var(--font-serif); font-size: clamp(1.4rem, 2.5vw, 2rem); font-weight: 400; font-style: italic; color: var(--warm-gray-medium); margin-bottom: 40px; line-height: 1.4; }
         .hero-meta { display: flex; gap: 24px; flex-wrap: wrap; margin-bottom: 48px; }
         .hero-meta-item { font-size: 0.82rem; color: rgba(248,246,243,0.45); font-weight: 500; letter-spacing: 0.04em; }
@@ -231,7 +232,7 @@
         .btn-primary { background: var(--primary-red); color: white; padding: 16px 36px; border-radius: 4px; font-weight: 600; font-size: 0.95rem; text-decoration: none; transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease; display: inline-block; box-shadow: 0 4px 20px rgba(192,0,0,0.3); }
         .btn-primary:hover { background: #D63E20; transform: translateY(-2px); box-shadow: 0 8px 30px rgba(192,0,0,0.4); }
         .btn-ghost { background: transparent; color: rgba(248, 246, 243, 0.8); padding: 16px 36px; border-radius: 4px; font-weight: 500; font-size: 0.95rem; text-decoration: none; border: 1px solid rgba(248,246,243,0.25); transition: all 0.3s ease; display: inline-block; }
-        .btn-ghost:hover { border-color: rgba(248,246,243,0.6); color: #F8F6F3; background: rgba(248,246,243,0.06); }
+        .btn-ghost:hover { border-color: rgba(248,246,243,0.6); color: var(--warm-white); background: rgba(248,246,243,0.06); }
 
         /* ===== VALUE STACK SECTION ===== */
         .value-stack-section {
@@ -351,7 +352,7 @@
         .related-card p { font-size: 0.9rem; color: var(--warm-gray-dark); line-height: 1.7; }
 
         /* ===== FOOTER ===== */
-        .footer { background: #1a1a1a; color: rgba(248,246,243,0.6); padding: 60px 0 30px; }
+        .footer { background: var(--deep-charcoal); color: rgba(248,246,243,0.6); padding: 60px 0 30px; }
         .footer-content { display: grid; grid-template-columns: 2fr 1fr; gap: 60px; margin-bottom: 40px; }
         .footer-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 24px; }
         .footer-links a { color: rgba(248,246,243,0.5); text-decoration: none; font-size: 0.88rem; transition: color 0.3s ease; }
@@ -380,6 +381,7 @@
             .footer-content { grid-template-columns: 1fr; gap: 30px; }
         }
 
+        @media (max-width: 480px) { .article-layout > *, .signal-grid > * { min-width: 0; } .article-prose, .signal-card { overflow-wrap: anywhere; } }
     </style>
     <script type="application/ld+json">
 {

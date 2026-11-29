@@ -59,8 +59,8 @@
     <meta property="og:url" content="https://agentic.contraco.net/">
     <meta property="og:title" content="The Agentic Exposure Audit | contraco">
     <meta property="og:description" content="Autonomous AI agents are bypassing the traditional checkout. contraco executes surgical architectural audits for technical leadership and enterprise boards.">
-    <meta property="og:logo" content="https://contraco.net/Logo_rectangle.svg">
-    <meta property="og:image" content="https://contraco.net/contraco_4K.png">
+    <meta property="og:logo" content="https://agentic.contraco.net/Logo_rectangle.svg">
+    <meta property="og:image" content="https://agentic.contraco.net/contraco_4K.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="contraco - The Agentic Exposure Audit">
@@ -69,7 +69,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="The Agentic Exposure Audit | contraco">
     <meta name="twitter:description" content="Autonomous AI agents are bypassing the traditional checkout. contraco secures enterprise architecture for the autonomous economy." >
-    <meta name="twitter:image" content="https://contraco.net/contraco_4K.png">
+    <meta name="twitter:image" content="https://agentic.contraco.net/contraco_4K.png">
 
 
     <!-- Schema.org Article -->
@@ -77,7 +77,7 @@
     {
         "@context": "https://schema.org",
         "@type": "Article",
-        "headline": "The Agentic Exposure Audit: Securing Enterprise Architecture for the Autonomous Economy",
+        "headline": "The Agentic Exposure Audit",
         "description": "Autonomous AI agents are systematically bypassing the traditional checkout, executing transactions directly at the API layer. contraco audits your architectural readiness.",
         "url": "https://agentic.contraco.net/",
         "datePublished": "2026-05-25",
@@ -101,9 +101,10 @@
           "@type": "WebPage",
           "@id": "https://agentic.contraco.net/#webpage",
           "url": "https://agentic.contraco.net/",
-          "name": "The Agentic Exposure Audit | contraco",
+          "name": "The Agentic Exposure Audit | Frank Meltke | contraco",
           "description": "Securing Enterprise Architecture for the Autonomous Economy. We conduct surgical architectural audits for technical leadership to analyze API readiness against algorithmic arbitrage.",
-          "dateModified": "2026-11-15"
+          "dateModified": "2026-11-15",
+          "isPartOf": { "@type": "WebSite", "@id": "https://agentic.contraco.net/#website", "name": "Agentic Exposure Audit", "url": "https://agentic.contraco.net/" }
         },
         {
           "@type": "Person",
@@ -300,7 +301,7 @@
         /* ===== HERO ===== */
         .hero {
             padding: 160px 0 100px;
-            background: linear-gradient(160deg, var(--deep-charcoal) 0%, #2a2a2a 60%, #1a1a1a 100%);
+            background: var(--deep-charcoal);
             position: relative;
             overflow: hidden;
         }
@@ -337,7 +338,7 @@
             gap: 10px;
             background: rgba(192, 0, 0, 0.15);
             border: 1px solid rgba(192, 0, 0, 0.3);
-            color: #ff6b6b;
+            color: var(--warm-gray-light);
             font-size: 0.78rem;
             font-weight: 600;
             letter-spacing: 0.12em;
@@ -366,7 +367,7 @@
             font-size: clamp(2.8rem, 5.5vw, 4.8rem);
             font-weight: 600;
             line-height: 1.1;
-            color: #F8F6F3;
+            color: var(--warm-white);
             margin-bottom: 12px;
         }
 
@@ -432,7 +433,7 @@
 
         .btn-ghost:hover {
             border-color: rgba(248,246,243,0.6);
-            color: #F8F6F3;
+            color: var(--warm-white);
             background: rgba(248,246,243,0.06);
         }
 
@@ -484,7 +485,7 @@
             gap: 0 32px;
             align-items: start;
         }
-        .signal-card--primary .signal-num { color: #ffffff; }
+        .signal-card--primary .signal-num { color: white; }
 
         .signal-card--primary:hover {
             transform: translateX(4px);
@@ -539,7 +540,7 @@
         .signal-card--primary .signal-tag {
             background: rgba(192,0,0,0.2);
             border-color: rgba(192,0,0,0.35);
-            color: #ff8080;
+            color: var(--warm-gray-light);
         }
 
         .signal-footer {
@@ -783,8 +784,8 @@
             box-shadow: var(--shadow-medium);
         }
 
-        .fw-card-alert { background: #fff8f8; }
-        .fw-card-critical { background: #fff0f0; border-left-color: rgba(192,0,0,0.3); }
+        .fw-card-alert { background: rgba(192, 0, 0, 0.04); }
+        .fw-card-critical { background: rgba(192, 0, 0, 0.08); border-left-color: rgba(192,0,0,0.3); }
 
         .fw-badge {
             background: var(--deep-charcoal);
@@ -1015,7 +1016,7 @@
             justify-content: center;
             font-size: 0.72rem;
             font-weight: 700;
-            color: #ff8080;
+            color: var(--warm-gray-light);
             flex-shrink: 0;
             margin-top: 2px;
         }
@@ -1050,7 +1051,7 @@
 
         /* ===== FOOTER ===== */
         .footer {
-            background: #1a1a1a;
+            background: var(--deep-charcoal);
             color: rgba(248,246,243,0.6);
             padding: 60px 0 30px;
         }
@@ -1137,6 +1138,7 @@
             .footer-content { grid-template-columns: 1fr; gap: 30px; }
         }
 
+        @media (max-width: 480px) { .article-layout > *, .signal-grid > * { min-width: 0; } .article-prose, .signal-card { overflow-wrap: anywhere; } }
     </style>
 </head>
 <body>
@@ -1228,7 +1230,7 @@
                         <div class="signal-tag">Reward Function &middot; Agent Governance</div>
                 </div>
                 <div class="signal-footer">
-                    <p>Signals 01&ndash;04: Google Marketing Live, May 20, 2026. <a href="https://blog.google/products-and-platforms/products/shopping/shopping-updates-google-marketing-live/" target="_blank" rel="noopener" style="color: var(--primary-red);">Google Official Blog &#8599;</a> &nbsp;&bull;&nbsp; Signal 02, Tech Council: <a href="https://www.newsfilecorp.com/release/294133/" target="_blank" rel="noopener" style="color: var(--primary-red);">UCP release, April 24, 2026 &#8599;</a> &nbsp;&bull;&nbsp; Signal 03: <a href="https://blog.google/products-and-platforms/products/shopping/ucp-updates/" target="_blank" rel="noopener" style="color: var(--primary-red);">Google, March 19, 2026 &#8599;</a> &nbsp;&bull;&nbsp; Signal 05: Gopuff Go launch, June 3, 2026. <a href="https://www.businesswire.com/news/home/20260602953080/en/Gopuff-and-SpaceXAI-Launch-Go-an-AI-Powered-Personal-Shopping-Genius-That-Predicts-and-Delivers-Orders-in-Minutes" target="_blank" rel="noopener" style="color: var(--primary-red);">Business Wire &#8599;</a> &nbsp;&bull;&nbsp; Signal 06: <a href="https://arxiv.org/abs/2512.24873" target="_blank" rel="noopener" style="color: var(--primary-red);">arXiv:2512.24873 &#8599;</a> &nbsp;&bull;&nbsp; <a href="https://signal.meltke.com/rl-pathfinding.html" style="color: var(--primary-red);">Interactive simulation &#8599;</a></p>
+                    <p>Signals 01 to 04: Google Marketing Live, May 20, 2026. <a href="https://blog.google/products-and-platforms/products/shopping/shopping-updates-google-marketing-live/" target="_blank" rel="noopener" style="color: var(--primary-red);">Google Official Blog &#8599;</a> &nbsp;&bull;&nbsp; Signal 02, Tech Council: <a href="https://www.newsfilecorp.com/release/294133/" target="_blank" rel="noopener" style="color: var(--primary-red);">UCP release, April 24, 2026 &#8599;</a> &nbsp;&bull;&nbsp; Signal 03: <a href="https://blog.google/products-and-platforms/products/shopping/ucp-updates/" target="_blank" rel="noopener" style="color: var(--primary-red);">Google, March 19, 2026 &#8599;</a> &nbsp;&bull;&nbsp; Signal 05: Gopuff Go launch, June 3, 2026. <a href="https://www.businesswire.com/news/home/20260602953080/en/Gopuff-and-SpaceXAI-Launch-Go-an-AI-Powered-Personal-Shopping-Genius-That-Predicts-and-Delivers-Orders-in-Minutes" target="_blank" rel="noopener" style="color: var(--primary-red);">Business Wire &#8599;</a> &nbsp;&bull;&nbsp; Signal 06: <a href="https://arxiv.org/abs/2512.24873" target="_blank" rel="noopener" style="color: var(--primary-red);">arXiv:2512.24873 &#8599;</a> &nbsp;&bull;&nbsp; <a href="https://signal.meltke.com/rl-pathfinding.html" style="color: var(--primary-red);">Interactive simulation &#8599;</a></p>
                 </div>
             </div>
         </section>

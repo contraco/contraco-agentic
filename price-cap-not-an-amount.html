@@ -59,8 +59,8 @@
     <meta property="og:url" content="https://agentic.contraco.net/price-cap-not-an-amount.html">
     <meta property="og:title" content="A Price Cap Is Not an Amount | contraco">
     <meta property="og:description" content="Cloudflare Wallets ship with a spending cap and an allowlist. A cap is not an amount. An allowlist is not a payee. The buyer side of the agentic internet is shipping without an authorization layer.">
-    <meta property="og:logo" content="https://contraco.net/Logo_rectangle.svg">
-    <meta property="og:image" content="https://contraco.net/contraco_4K.png">
+    <meta property="og:logo" content="https://agentic.contraco.net/Logo_rectangle.svg">
+    <meta property="og:image" content="https://agentic.contraco.net/contraco_4K.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="contraco - A Price Cap Is Not an Amount">
@@ -69,7 +69,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="A Price Cap Is Not an Amount | contraco">
     <meta name="twitter:description" content="Cloudflare Wallets ship with a spending cap and an allowlist. A cap is not an amount. An allowlist is not a payee. A forensic look at the authorization gap in agentic payments, by Frank Meltke.">
-    <meta name="twitter:image" content="https://contraco.net/contraco_4K.png">
+    <meta name="twitter:image" content="https://agentic.contraco.net/contraco_4K.png">
 
     <!-- Schema.org Article -->
     <script type="application/ld+json">
@@ -90,6 +90,7 @@
         "publisher": { "@type": "Organization", "name": "contraco", "url": "https://contraco.net/", "logo": { "@type": "ImageObject", "url": "https://contraco.net/Logo_rectangle.svg" } },
         "isPartOf": {
             "@type": "WebSite",
+            "@id": "https://agentic.contraco.net/#website",
             "name": "Agentic Exposure Audit",
             "url": "https://agentic.contraco.net/"
         }
@@ -237,7 +238,7 @@
             transition: var(--transition-fast);
         }
 
-        .nav-cta:hover { background: #a80000; transform: translateY(-1px); }
+        .nav-cta:hover { background: #D63E20; transform: translateY(-1px); }
 
         .menu-toggle {
             display: none;
@@ -338,7 +339,7 @@
             transition: var(--transition-fast);
         }
 
-        .btn-primary:hover { background: #a80000; transform: translateY(-2px); }
+        .btn-primary:hover { background: #D63E20; transform: translateY(-2px); }
 
         .btn-ghost {
             background: transparent;
@@ -638,7 +639,7 @@
 
         /* ===== FOOTER ===== */
         .footer {
-            background: #1a1a1a;
+            background: var(--deep-charcoal);
             color: rgba(248,246,243,0.6);
             padding: 60px 0 30px;
         }
@@ -723,6 +724,7 @@
             .footer-content { grid-template-columns: 1fr; gap: 30px; }
         }
 
+        @media (max-width: 480px) { .article-layout > *, .signal-grid > * { min-width: 0; } .article-prose, .signal-card { overflow-wrap: anywhere; } }
     </style>
     <script type="application/ld+json">
 {
