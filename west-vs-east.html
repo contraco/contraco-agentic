@@ -172,6 +172,9 @@
             transition: var(--transition-fast);
             box-shadow: 0 2px 10px rgba(0,0,0,0.05);
         }
+        h2[id] {
+            scroll-margin-top: 100px;
+        }
 
         .nav-container {
             position: relative;
@@ -823,7 +826,7 @@
 
                         <p class="lead">When numbers of this magnitude surface from a single ecosystem, the instinct in Western markets is to treat it as a curiosity specific to that ecosystem. This instinct is incorrect. The Alipay number does not describe a cultural phenomenon. It describes what happens when the architectural conditions for agentic commerce are met inside a single integrated environment.</p>
 
-                        <h2>The Super-App Advantage: Why Alipay Could and Western Incumbents Could Not</h2>
+                        <h2 id="the-super-app-advantage">The Super-App Advantage: Why Alipay Could and Western Incumbents Could Not</h2>
 
                         <p>The conventional framing places Alipay's success in agentic commerce as a product of China's payment culture, regulatory environment, or consumer behavior. These factors are real but secondary. The primary explanation is that Ant Group built a closed ecosystem in which every layer required for autonomous commercial transactions, including discovery, negotiation, payment, and settlement, operates within a single integrated governance architecture.</p>
 
@@ -837,7 +840,7 @@
 
                         <p>Alipay did not solve the agent authentication problem. Alipay avoided it by ensuring all parties in the transaction were already inside a single governed space. This is a critically important distinction, because it explains precisely why the Western market cannot simply copy the approach. The Western commercial landscape was not built inside a single integrated platform. It was built across hundreds of competing institutional boundaries, each with its own identity framework, consent model, and payment processing relationship.</p>
 
-                        <h2>The Frankfurt U4 Scenario: A Diagnostic for Western Readiness</h2>
+                        <h2 id="the-frankfurt-u4-scenario">The Frankfurt U4 Scenario: A Diagnostic for Western Readiness</h2>
 
                         <p>Consider a concrete scenario that illustrates the gap with precision. A commuter travels on the U4 in Frankfurt every weekday. Each morning they exit at Konstablerwache, walk two minutes, and purchase a large latte at Starbucks, paying by credit card. The barista writes their name on the cup. The coffee is ready when they arrive at the counter.</p>
 
@@ -856,7 +859,7 @@
                             <p class="scenario-outcome">This is not a futurist projection. Every technical component described exists today. The barriers preventing execution are not technical. They are architectural.</p>
                         </div>
 
-                        <h2>The Four Fragmentation Barriers</h2>
+                        <h2 id="four-fragmentation-barriers">The Four Fragmentation Barriers</h2>
 
                         <p>Now examine what that identical transaction must traverse in the Western fragmented market. Between the smartphone agent and the completed Starbucks payment, there are four distinct institutional boundaries, each with its own trust model, each requiring a separate authorization handshake that no current standard protocol can execute autonomously.</p>
 
@@ -899,7 +902,7 @@
 
                         <p>Each of these boundaries represents not a technical impossibility but an institutional trust gap. The Starbucks agent cannot simply accept the smartphone agent's declaration that its owner agrees to pay EUR 5. Without a cryptographically verifiable credential from an authority that the Starbucks PSP recognizes, that declaration is legally and commercially worthless. The payment cannot execute autonomously. The human must pull out their phone, tap their card, or authenticate in some way. The ambient zero-click experience collapses at the first boundary.</p>
 
-                        <h2>The Missing Link: A Trust Protocol for Fragmented Markets</h2>
+                        <h2 id="the-trust-protocol-gap">The Missing Link: A Trust Protocol for Fragmented Markets</h2>
 
                         <p>Alipay's own 2026 development is instructive here. In January 2026 it introduced the Agentic Commerce Trust Protocol, and in May 2026 it launched its AI Wallet, which gives users direct control over agent-driven payment parameters. The protocol creates a common, verifiable language for AI agents and service platforms to communicate intent and authority before money changes hands.</p>
 
@@ -907,7 +910,7 @@
 
                         <p>For the Frankfurt U4 scenario to execute without human intervention in a European context, an equivalent protocol must exist that can bridge all four fragmentation layers described above. The smartphone agent must be able to generate a cryptographically signed credential, containing its payment authorization parameters, that the Starbucks merchant agent can verify against a trusted issuing authority, and that the Starbucks PSP can accept as sufficient authorization for settlement execution.</p>
 
-                        <h2>The European Infrastructure Position: Wero and the A2A Opportunity</h2>
+                        <h2 id="wero-and-a2a">The European Infrastructure Position: Wero and the A2A Opportunity</h2>
 
                         <p>European markets are not without structural advantages in building toward this outcome, though those advantages are not yet assembled into a coherent architecture. The most significant is the account-to-account payment infrastructure that SEPA Instant enables, and that Wero is operationalizing as a consumer-facing product.</p>
 
@@ -921,7 +924,7 @@
 
                         <p>The emergence of open-standard trust protocols, most notably the Agentic Commerce Protocol published by Stripe and OpenAI under the Apache 2.0 license on 29 September 2025, represents the first credible attempt to build this missing layer for fragmented Western markets. ACP does not mandate a specific payment rail. It standardizes the agent-to-agent negotiation and credential exchange layer. Once the handshake is complete, the settlement can route through Wero, SEPA Instant, or any other compatible execution layer.</p>
 
-                        <h2>What This Means for European Enterprise Architecture</h2>
+                        <h2 id="enterprise-implications">What This Means for European Enterprise Architecture</h2>
 
                         <p>The practical implication for European enterprises with transactional API surfaces is that the window between fragmented status quo and functional ambient commerce is a trust protocol gap, not a technology gap. When an interoperable agentic trust protocol achieves sufficient ecosystem adoption, the four fragmentation barriers described in the diagram above can collapse with remarkable speed.</p>
 
@@ -938,12 +941,12 @@
                             <h4>Contents</h4>
                             <ul>
                                 <li><a href="#the-number">The 300M Number</a></li>
-                                <li><a href="#the-number">The Super-App Advantage</a></li>
-                                <li><a href="#the-number">The Frankfurt U4 Scenario</a></li>
-                                <li><a href="#the-number">Four Fragmentation Barriers</a></li>
-                                <li><a href="#the-number">The Trust Protocol Gap</a></li>
-                                <li><a href="#the-number">Wero and A2A</a></li>
-                                <li><a href="#the-number">Enterprise Implications</a></li>
+                                <li><a href="#the-super-app-advantage">The Super-App Advantage</a></li>
+                                <li><a href="#the-frankfurt-u4-scenario">The Frankfurt U4 Scenario</a></li>
+                                <li><a href="#four-fragmentation-barriers">Four Fragmentation Barriers</a></li>
+                                <li><a href="#the-trust-protocol-gap">The Trust Protocol Gap</a></li>
+                                <li><a href="#wero-and-a2a">Wero and A2A</a></li>
+                                <li><a href="#enterprise-implications">Enterprise Implications</a></li>
                             </ul>
                         </div>
 

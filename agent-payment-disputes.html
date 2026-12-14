@@ -172,6 +172,9 @@
             transition: var(--transition-fast);
             box-shadow: 0 2px 10px rgba(0,0,0,0.05);
         }
+        h2[id] {
+            scroll-margin-top: 100px;
+        }
 
         .nav-container {
             position: relative;
@@ -798,7 +801,7 @@
 
                         <p class="lead">A customer rejects a charge. The purchase was made by an AI agent. The bank now has to decide what happened, and the approval record it holds answers only one of the three things the customer may be saying.</p>
 
-                        <h2>Three Disputes That Look Alike</h2>
+                        <h2 id="three-disputes-that-look-alike">Three Disputes That Look Alike</h2>
 
                         <p>An agent purchase can be contested in three ways, and each calls for different evidence.</p>
 
@@ -810,13 +813,13 @@
 
                         <p>At the dispute desk all three arrive as the same message, a cardholder who rejects a charge.</p>
 
-                        <h2>The Agent That Buys Anyway</h2>
+                        <h2 id="the-agent-that-buys-anyway">The Agent That Buys Anyway</h2>
 
                         <p>The second dispute is not a rare edge case. On 5 November 2026 Visa published a benchmark in which 22 AI models from 12 labs worked through 15 shopping tasks, three attempts each. The models passed 57.2 percent of the runs. About 54 percent of the failed runs still ended in a purchase. Either the product did not meet the requirements the customer had stated, or the agent had not uncovered all of them before it bought.</p>
 
                         <p>The test covered the buying decision and stopped before checkout. Visa says it will extend it to checkout, payment and order placement. Our reading is that every one of those failed purchases could have been made by a registered agent with a valid credential and a customer approval. Nothing in the payment would have looked wrong.</p>
 
-                        <h2>The Claim Nobody Can Check</h2>
+                        <h2 id="the-claim-nobody-can-check">The Claim Nobody Can Check</h2>
 
                         <p>The third dispute grows with the second. American Banker reported on 6 November 2026 that first-party fraud is rising and could worsen as agentic commerce spreads. A fraud analyst quoted there expects some customers to claim that they never authorized an agent when in fact they did. She names audit logs, read together with transaction history and dispute patterns, as the material that separates a legitimate dispute from an attempt to defraud.</p>
 
@@ -824,7 +827,7 @@
                             <p>An approval record protects the bank against the first dispute. Only a record of what the customer asked for can decide the second and the third.</p>
                         </div>
 
-                        <h2>What the Card Networks Are Building</h2>
+                        <h2 id="what-the-card-networks-are-building">What the Card Networks Are Building</h2>
 
                         <p>The networks have seen the gap, and their answers are on the public record.</p>
 
@@ -838,7 +841,7 @@
 
                         <p>The first live case arrived on 12 November 2026. Travelport, Booked AI, Basis Theory and Mastercard reported a flight purchase in which the customer's approval was linked to the transaction through Verifiable Intent, so that a payment that did not match the approval would not have gone through. That purchase is part of the comparison in <a href="https://agentic.contraco.net/how-agents-pay.html" style="color: var(--primary-red); font-weight: 500;">How Autonomous Agents Execute Payments</a>.</p>
 
-                        <h2>What Is Still Missing</h2>
+                        <h2 id="what-is-still-missing">What Is Still Missing</h2>
 
                         <p>None of these announcements says that a card network's dispute rules have changed. They describe evidence. They do not yet say who must accept that evidence, within which deadline, and with what effect on a chargeback.</p>
 
@@ -846,7 +849,7 @@
 
                         <p>The third gap is the way back. An agent that can buy on a mandate has no standard way to return, claim or reverse on the same mandate. That is the Undo Architecture described in <a href="https://agentic.contraco.net/how-agents-pay.html" style="color: var(--primary-red); font-weight: 500;">How Autonomous Agents Execute Payments</a>, and no announcement in this analysis closes it.</p>
 
-                        <h2>Who Holds the Record</h2>
+                        <h2 id="who-holds-the-record">Who Holds the Record</h2>
 
                         <p>A record of what the customer asked for helps only if the party that decides the dispute can see it. Three items from December 2026 show how often it cannot.</p>
 
@@ -858,7 +861,7 @@
 
                         <p>Practitioners add a fourth gap. A signed mandate is often the agent's own summary of the request, so when the summary is wrong every document agrees and the purchase is still not what the customer wanted. Hilla Peled put it as "within the mandate, but not what I meant." Our reading is that a mandate proves the envelope the agent worked in. Only the customer's own words, kept outside the agent, can show whether the agent stayed true to them. How US banks have meanwhile assigned the loss of a wrong agent payment to the customer is covered in <a href="https://contraco.net/agent-liability-bank-terms.html" style="color: var(--primary-red); font-weight: 500;">Your Agent, Your Loss</a>.</p>
 
-                        <h2>What to Settle Before the First Dispute</h2>
+                        <h2 id="what-to-settle-first">What to Settle Before the First Dispute</h2>
 
                         <p>Issuers, merchants and agent operators can decide four things today, whatever standard prevails.</p>
 
@@ -883,13 +886,13 @@
                         <div class="sidebar-block">
                             <h4>Contents</h4>
                             <ul>
-                                <li><a href="#the-analysis">Three Disputes That Look Alike</a></li>
-                                <li><a href="#the-analysis">The Agent That Buys Anyway</a></li>
-                                <li><a href="#the-analysis">The Claim Nobody Can Check</a></li>
-                                <li><a href="#the-analysis">What the Card Networks Are Building</a></li>
-                                <li><a href="#the-analysis">What Is Still Missing</a></li>
-                                <li><a href="#the-analysis">Who Holds the Record</a></li>
-                                <li><a href="#the-analysis">What to Settle First</a></li>
+                                <li><a href="#three-disputes-that-look-alike">Three Disputes That Look Alike</a></li>
+                                <li><a href="#the-agent-that-buys-anyway">The Agent That Buys Anyway</a></li>
+                                <li><a href="#the-claim-nobody-can-check">The Claim Nobody Can Check</a></li>
+                                <li><a href="#what-the-card-networks-are-building">What the Card Networks Are Building</a></li>
+                                <li><a href="#what-is-still-missing">What Is Still Missing</a></li>
+                                <li><a href="#who-holds-the-record">Who Holds the Record</a></li>
+                                <li><a href="#what-to-settle-first">What to Settle First</a></li>
                             </ul>
                         </div>
 

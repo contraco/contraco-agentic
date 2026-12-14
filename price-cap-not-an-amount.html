@@ -172,6 +172,9 @@
             transition: var(--transition-fast);
             box-shadow: 0 2px 10px rgba(0,0,0,0.05);
         }
+        h2[id] {
+            scroll-margin-top: 100px;
+        }
 
         .nav-container {
             position: relative;
@@ -798,7 +801,7 @@
 
                         <p class="lead">The buyer side of the agentic internet is being built. The wallet layer is shipping. The settlement rail is live. The authorization layer is not there.</p>
 
-                        <h2>The Cloudflare Wallets Authorization Model</h2>
+                        <h2 id="the-cloudflare-wallets-model">The Cloudflare Wallets Authorization Model</h2>
 
                         <p>Cloudflare has presented how they will support the buyer side of the agentic internet. The product is called Cloudflare Wallets. There are three controls if an autonomous agent makes a purchase:</p>
 
@@ -812,7 +815,7 @@
 
                         <p>That is the entire authorization model.</p>
 
-                        <h2>What PSD2 Dynamic Linking Actually Requires</h2>
+                        <h2 id="psd2-dynamic-linking">What PSD2 Dynamic Linking Actually Requires</h2>
 
                         <p>Commission Delegated Regulation (EU) 2018/389, Article 5 regulates PSD2 dynamic linking. The rule is precise: an authentication code must be dynamically linked to a specific amount and a specific payee. Any change to the amount or the payee invalidates it.</p>
 
@@ -824,11 +827,11 @@
                             <p>A cap is not an amount. An allowlist is not a payee. Together they describe a budget, not an authorization.</p>
                         </div>
 
-                        <h2>Settlement via x402: An Architecture Without Custody</h2>
+                        <h2 id="settlement-via-x402">Settlement via x402: An Architecture Without Custody</h2>
 
                         <p>Settlement runs in USDC over x402, a micropayment protocol that attaches payments directly to HTTP requests using stablecoin. On 14 July 2026 the x402 Foundation became operational under the Linux Foundation, with Cloudflare as a founding member. So far there is no chargeback mechanism. The Cloudflare announcement names no custodian, no banking partner, no onramp provider, and no entity responsible for identity or compliance. That absence is not an oversight in the announcement. It reflects the architecture.</p>
 
-                        <h2>Provenance Is Not Authorization</h2>
+                        <h2 id="provenance-vs-authorization">Provenance Is Not Authorization</h2>
 
                         <p>Cloudflare has also built Web Bot Auth. Each agent registers its identity via a cryptographic keypair. The cloudflare.pay handle, research.example.cloudflare.pay, makes that keypair human-readable. Businesses decide whether to prioritize agents, as declaring identity is optional, that have registered a handle.</p>
 
@@ -836,7 +839,7 @@
 
                         <p>A verified keypair is a provenance claim. What the agentic internet is missing is not provenance, it is authorization. Confirmation that this agent, for this principal, is permitted to make this category of purchase, subject to this mandate, with these constraints. And it is competence and assurance that the agent's judgment meets the standard required for the decision it is making. Neither payment infrastructure nor provenance answers those questions.</p>
 
-                        <h2>What the Payment Networks Are Building</h2>
+                        <h2 id="what-payment-networks-are-building">What the Payment Networks Are Building</h2>
 
                         <p>Payment networks are moving fast. Each of the following examples addresses the wallet and the mandate.</p>
 
@@ -848,7 +851,7 @@
 
                         <p>We at contraco call this layer the "agent verification layer." The question it answers is not "did the wallet authorize this transaction" but "was this agent authorized and competent to initiate it."</p>
 
-                        <h2>Rails Before Trust</h2>
+                        <h2 id="rails-before-trust">Rails Before Trust</h2>
 
                         <p>Agentic internet is getting its payment rails before its trust layer. Cloudflare Wallets will process transactions. x402 will settle them. Neither will tell you whether the agent that initiated the transaction should have done so.</p>
 
@@ -878,12 +881,12 @@
                         <div class="sidebar-block">
                             <h4>Contents</h4>
                             <ul>
-                                <li><a href="#the-analysis">The Cloudflare Wallets Model</a></li>
-                                <li><a href="#the-analysis">PSD2 Dynamic Linking</a></li>
-                                <li><a href="#the-analysis">Settlement via x402</a></li>
-                                <li><a href="#the-analysis">Provenance vs. Authorization</a></li>
-                                <li><a href="#the-analysis">What Payment Networks Are Building</a></li>
-                                <li><a href="#the-analysis">Rails Before Trust</a></li>
+                                <li><a href="#the-cloudflare-wallets-model">The Cloudflare Wallets Model</a></li>
+                                <li><a href="#psd2-dynamic-linking">PSD2 Dynamic Linking</a></li>
+                                <li><a href="#settlement-via-x402">Settlement via x402</a></li>
+                                <li><a href="#provenance-vs-authorization">Provenance vs. Authorization</a></li>
+                                <li><a href="#what-payment-networks-are-building">What Payment Networks Are Building</a></li>
+                                <li><a href="#rails-before-trust">Rails Before Trust</a></li>
                             </ul>
                         </div>
 
